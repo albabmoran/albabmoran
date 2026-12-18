@@ -14,7 +14,7 @@
 
 </div>
 
-# Hola, soy Alba Ben-Amed Morán 👋
+# Hola, soy Alba 👋
 
 Estudiante de **42 Madrid** (`albben-a`) y del **doble grado en Psicología y Criminología en la Universidad Pontificia Comillas**. Mi perfil combina dos mundos que se refuerzan: la programación de sistemas y algoritmia que aprendo en 42, y el análisis del comportamiento humano, social y criminológico de mi doble grado. Me interesa especialmente aplicar la tecnología a problemas reales de análisis de información, como demuestra mi Trabajo de Fin de Grado.
 
