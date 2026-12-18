@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2E,50:0B3D5C,100:00A86B&height=220&section=header&text=Alba%20Ben-Amed%20Mor%C3%A1n&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=42%20Madrid%20%7C%20Psicolog%C3%ADa%20%2B%20Criminolog%C3%ADa%20%7C%20Comillas&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Alba Ben-Amed Morán"/>
 
 <a href="https://github.com/albabmoran">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=900&color=00C853&center=true&vCenter=true&width=720&lines=Desarrolladora+en+formaci%C3%B3n+en+42+Madrid;Psic%C3%B3loga+y+crimin%C3%B3loga+en+Comillas;Algoritmia%2C+concurrencia+e+IA+aplicada;Tecnolog%C3%ADa+para+entender+el+comportamiento+humano" alt="Presentación animada"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=900&color=00875A&center=true&vCenter=true&width=720&lines=Desarrolladora+en+formaci%C3%B3n+en+42+Madrid;Psic%C3%B3loga+y+crimin%C3%B3loga+en+Comillas;Algoritmia%2C+concurrencia+e+IA+aplicada;Tecnolog%C3%ADa+para+entender+el+comportamiento+humano" alt="Presentación animada"/>
 </a>
 
 <br/>
