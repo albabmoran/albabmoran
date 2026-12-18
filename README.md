@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B4533C,50:6E4AFF,100:009688&height=220&section=header&text=Alba%20Ben-Amed%20Mor%C3%A1n&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=42%20Madrid%20%7C%20Psicolog%C3%ADa%20%2B%20Criminolog%C3%ADa%20%7C%20Comillas&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Alba Ben-Amed Morán"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2E,50:0B3D5C,100:00A86B&height=220&section=header&text=Alba%20Ben-Amed%20Mor%C3%A1n&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=42%20Madrid%20%7C%20Psicolog%C3%ADa%20%2B%20Criminolog%C3%ADa%20%7C%20Comillas&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Alba Ben-Amed Morán"/>
 
 <a href="https://github.com/albabmoran">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=900&color=6E4AFF&center=true&vCenter=true&width=720&lines=Desarrolladora+en+formaci%C3%B3n+en+42+Madrid+%F0%9F%92%BB;Psic%C3%B3loga+y+crimin%C3%B3loga+en+Comillas+%F0%9F%A7%A0;Algoritmia%2C+concurrencia+e+IA+aplicada+%F0%9F%A4%96;Tecnolog%C3%ADa+para+entender+el+comportamiento+humano+%F0%9F%94%8D" alt="Presentación animada"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=900&color=00C853&center=true&vCenter=true&width=720&lines=Desarrolladora+en+formaci%C3%B3n+en+42+Madrid;Psic%C3%B3loga+y+crimin%C3%B3loga+en+Comillas;Algoritmia%2C+concurrencia+e+IA+aplicada;Tecnolog%C3%ADa+para+entender+el+comportamiento+humano" alt="Presentación animada"/>
 </a>
 
 <br/>
@@ -11,7 +11,7 @@
 <a href="https://www.linkedin.com/in/alba-ben-amed-mor%C3%A1n"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/albabmoran"><img src="https://img.shields.io/badge/GitHub-@albabmoran-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <img src="https://img.shields.io/badge/42_Madrid-albben--a-000000?style=for-the-badge&logo=42&logoColor=white" alt="42 Madrid"/>
-<img src="https://img.shields.io/badge/Comillas-Psicolog%C3%ADa_%2B_Criminolog%C3%ADa-B4533C?style=for-the-badge&logoColor=white" alt="Comillas"/>
+<img src="https://img.shields.io/badge/Comillas-Psicolog%C3%ADa_%2B_Criminolog%C3%ADa-0B3D5C?style=for-the-badge&logoColor=white" alt="Comillas"/>
 
 </div>
 
@@ -24,18 +24,6 @@ Estudiante de **42 Madrid** (`albben-a`) y del **doble grado en Psicología y Cr
 ---
 
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=albabmoran&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6E4AFF&icon_color=B4533C&text_color=C9D1D9&locale=es" height="165" alt="Estadísticas de GitHub"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=albabmoran&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6E4AFF&text_color=C9D1D9&locale=es" height="165" alt="Lenguajes más usados"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=albabmoran&theme=tokyonight&hide_border=true&background=0D1117&ring=B4533C&fire=6E4AFF&currStreakLabel=6E4AFF&locale=es" alt="Racha de contribuciones"/>
-
-</div>
-
----
 
 ## 🧭 Qué aptitudes he desarrollado con mis proyectos
 
@@ -91,6 +79,23 @@ En 42 no hay clases magistrales: cada proyecto se aprende investigando, probando
 
 ---
 
+
+## 📊 Mi actividad en GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=albabmoran&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=00E676&icon_color=2196F3&text_color=C9D1D9&locale=es" height="165" alt="Estadísticas de GitHub"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=albabmoran&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=00E676&text_color=C9D1D9&locale=es" height="165" alt="Lenguajes más usados"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=albabmoran&theme=tokyonight&hide_border=true&background=0B1220&ring=00C853&fire=2196F3&currStreakLabel=00E676&locale=es" alt="Racha de contribuciones"/>
+
+</div>
+
+
+---
+
 ## 🛠️ Tecnologías
 
 
@@ -122,7 +127,7 @@ En 42 no hay clases magistrales: cada proyecto se aprende investigando, probando
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:009688,50:6E4AFF,100:B4533C&height=120&section=footer&animation=fadeIn" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A86B,50:0B3D5C,100:071A2E&height=120&section=footer&animation=fadeIn" width="100%" alt=""/>
 
 *Gracias por visitar mi perfil — si buscas a alguien que combine código, análisis y curiosidad por las personas, hablemos.* 💬
 
