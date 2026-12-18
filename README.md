@@ -8,8 +8,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/alba-ben-amed-mor%C3%A1n"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/albabmoran"><img src="https://img.shields.io/badge/GitHub-@albabmoran-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/alba-ben-amed-mor%C3%A1n"><img src="https://img.shields.io/badge/LinkedIn-Alba_Ben--Amed_Mor%C3%A1n-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <img src="https://img.shields.io/badge/42_Madrid-albben--a-000000?style=for-the-badge&logo=42&logoColor=white" alt="42 Madrid"/>
 <img src="https://img.shields.io/badge/Comillas-Psicolog%C3%ADa_%2B_Criminolog%C3%ADa-0B3D5C?style=for-the-badge&logoColor=white" alt="Comillas"/>
 
