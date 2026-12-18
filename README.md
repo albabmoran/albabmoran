@@ -1,6 +1,6 @@
 # Hola, soy Alba Ben-Amed Morán 👋
 
-Estudiante de **42 Madrid** (`albben-a`) y de **Criminología en la Universidad Pontificia Comillas**. Mi perfil combina dos mundos que se refuerzan: la programación de sistemas y algoritmia que aprendo en 42, y el análisis social y criminológico de mi grado. Me interesa especialmente aplicar la tecnología a problemas reales de análisis de información, como demuestra mi Trabajo de Fin de Grado.
+Estudiante de **42 Madrid** (`albben-a`) y del **doble grado en Psicología y Criminología en la Universidad Pontificia Comillas**. Mi perfil combina dos mundos que se refuerzan: la programación de sistemas y algoritmia que aprendo en 42, y el análisis del comportamiento humano, social y criminológico de mi doble grado. Me interesa especialmente aplicar la tecnología a problemas reales de análisis de información, como demuestra mi Trabajo de Fin de Grado.
 
 > Busco oportunidades donde pueda seguir creciendo como desarrolladora, aportando rigor algorítmico, capacidad de aprendizaje autónomo y una mirada analítica poco habitual en perfiles puramente técnicos.
 
@@ -37,7 +37,7 @@ En 42 no hay clases magistrales: cada proyecto se aprende investigando, probando
 - **Aprendizaje autónomo y entre pares:** la metodología 42 me ha entrenado para enfrentarme a problemas nuevos sin guion, buscar documentación y defender mis soluciones en revisiones de código.
 - **Trabajo en equipo:** varios proyectos desarrollados en pareja, con reparto de tareas y revisión mutua.
 - **Documentación:** cada repositorio incluye un README que explica el problema, las decisiones de diseño y cómo ejecutar el proyecto.
-- **Pensamiento analítico interdisciplinar:** formación criminológica aplicada al diseño de herramientas de análisis OSINT, con atención a la ética, la privacidad y la fiabilidad de las fuentes.
+- **Pensamiento analítico interdisciplinar:** formación en psicología y criminología aplicada al diseño de herramientas de análisis OSINT, con atención a la ética, la privacidad y la fiabilidad de las fuentes.
 
 ---
 
@@ -72,7 +72,7 @@ En 42 no hay clases magistrales: cada proyecto se aprende investigando, probando
 ## 🎓 Formación
 
 - **42 Madrid** — programación (metodología *peer-to-peer*, por proyectos).
-- **Grado en Criminología, Universidad Pontificia Comillas** — TFG sobre fuentes abiertas (OSINT) aplicadas a la investigación criminológica, con entrega en marzo de 2027.
+- **Doble grado en Psicología y Criminología, Universidad Pontificia Comillas** — TFG sobre fuentes abiertas (OSINT) aplicadas a la investigación criminológica, con entrega en marzo de 2027.
 
 ---
 
