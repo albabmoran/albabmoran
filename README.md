@@ -1,16 +1,82 @@
-## Hi there 👋
+# Hola, soy Alba Ben-Amed Morán 👋
 
-<!--
-**albabmoran/albabmoran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **42 Madrid** (`albben-a`) y de **Criminología en la Universidad Pontificia Comillas**. Mi perfil combina dos mundos que se refuerzan: la programación de sistemas y algoritmia que aprendo en 42, y el análisis social y criminológico de mi grado. Me interesa especialmente aplicar la tecnología a problemas reales de análisis de información, como demuestra mi Trabajo de Fin de Grado.
 
-Here are some ideas to get you started:
+> Busco oportunidades donde pueda seguir creciendo como desarrolladora, aportando rigor algorítmico, capacidad de aprendizaje autónomo y una mirada analítica poco habitual en perfiles puramente técnicos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧭 Qué aptitudes he desarrollado con mis proyectos
+
+En 42 no hay clases magistrales: cada proyecto se aprende investigando, probando, equivocándose y revisando el código de otros estudiantes (*peer learning*). Esto es lo que cada proyecto me ha enseñado y lo que una empresa puede esperar de mí:
+
+### Algoritmia y estructuras de datos
+- **Grafos y búsqueda de caminos:** BFS y DFS aplicados a laberintos, redes de hubs y resolución de conflictos entre agentes.
+- **Complejidad y optimización:** análisis Big-O y elección de la estrategia adecuada según el tamaño y el desorden de la entrada (de O(n²) a O(n log n)).
+- **Simulación por turnos y gestión de capacidad:** restricciones de recursos, recálculo de rutas ante bloqueos y resolución de conflictos.
+
+### Programación en C y sistemas
+- **Concurrencia:** hilos POSIX (`pthreads`), mutexes y variables de condición; prevención de *deadlocks*, inanición (*starvation*) y condiciones de carrera.
+- **Planificación:** políticas de *scheduling* FIFO y EDF (Earliest Deadline First).
+- **Fundamentos sólidos:** gestión manual de memoria, punteros, lectura por buffers y descriptores de fichero, funciones variádicas y creación de mi propia biblioteca estándar.
+- **Administración de sistemas:** virtualización, configuración de servidores Linux, usuarios, permisos, SSH, firewall y políticas de contraseñas.
+
+### Python e inteligencia artificial aplicada
+- **Diseño modular:** paquetes reutilizables, separación entre lógica e interfaz, *parsing* y validación robusta de entradas.
+- **Visualización:** representación gráfica de simulaciones con Pygame y MiniLibX.
+- **LLM y *function calling*:** decodificación restringida (*constrained decoding*) con árboles de prefijos y máquinas de estados finitos para generar JSON estructurado y válido a partir de lenguaje natural.
+- **RAG con supervisión humana:** sistemas donde la IA sugiere y la persona decide, con trazabilidad completa de las fuentes.
+
+### Desarrollo web full-stack
+- **Frontend:** Next.js con TypeScript, grafos interactivos y líneas temporales.
+- **Backend:** FastAPI (Python), modelado de datos relacional y API REST.
+- **Datos:** PostgreSQL con pgvector, exportación de informes a PDF.
+- **Despliegue:** Docker Compose y documentación técnica completa del proyecto.
+
+### Forma de trabajar
+- **Aprendizaje autónomo y entre pares:** la metodología 42 me ha entrenado para enfrentarme a problemas nuevos sin guion, buscar documentación y defender mis soluciones en revisiones de código.
+- **Trabajo en equipo:** varios proyectos desarrollados en pareja, con reparto de tareas y revisión mutua.
+- **Documentación:** cada repositorio incluye un README que explica el problema, las decisiones de diseño y cómo ejecutar el proyecto.
+- **Pensamiento analítico interdisciplinar:** formación criminológica aplicada al diseño de herramientas de análisis OSINT, con atención a la ética, la privacidad y la fiabilidad de las fuentes.
+
+---
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Qué es | Qué demuestra |
+|---|---|---|
+| [**NEXO**](https://github.com/albabmoran/NEXO) | Prototipo web de análisis OSINT para criminología (mi TFG): entidades, relaciones dirigidas y ponderadas, grafo interactivo, línea temporal, trazabilidad de fuentes e informes PDF, con sugerencias RAG supervisadas por la persona analista. Next.js + TypeScript, FastAPI, PostgreSQL/pgvector, Docker. | Desarrollo full-stack, modelado de datos, IA aplicada con criterio ético y capacidad de conectar tecnología con un dominio real. |
+| [**Fly-In**](https://github.com/albabmoran/Fly-in) | Simulación en Python de un enjambre de drones que navega una red de hubs con capacidades limitadas, bloqueos y conflictos, visualizada con Pygame. | Grafos, BFS, gestión de capacidad y flujo, simulación discreta y recálculo de rutas. |
+| [**CallMeMaybe**](https://github.com/albabmoran/call-me-maybe) | Sistema de *function calling* que convierte peticiones en lenguaje natural en llamadas JSON estructuradas usando un modelo de lenguaje con decodificación restringida. | IA aplicada, máquinas de estados, árboles de prefijos y generación de salidas válidas y tipadas. |
+| [**Codexion**](https://github.com/albabmoran/codexion) | Simulación concurrente en C con `pthreads`: coders que compiten por recursos compartidos con políticas FIFO y EDF. | Concurrencia, sincronización, prevención de *deadlocks* e inanición, planificación. |
+| [**A-Maze-ing**](https://github.com/albabmoran/a_maze_ing) | Generador y resolvedor de laberintos en Python (proyecto en equipo), con paquete reutilizable e interfaz gráfica. | DFS/BFS, diseño modular, trabajo colaborativo. |
+| [**push_swap**](https://github.com/albabmoran/push_swap) | Ordenación de enteros usando solo dos pilas y un conjunto restringido de operaciones, con varias estrategias según la complejidad. | Algoritmia, análisis de complejidad y optimización adaptativa. |
+
+### Fundamentos en C (42)
+- [**libft**](https://github.com/albabmoran/libft) — mi propia biblioteca de funciones en C.
+- [**ft_printf**](https://github.com/albabmoran/ft_printf) — reimplementación de `printf` con funciones variádicas.
+- [**get_next_line**](https://github.com/albabmoran/get_next_line) — lectura línea a línea con buffers y variables estáticas.
+- [**python_modules**](https://github.com/albabmoran/python_modules) — ejercicios progresivos de Python: POO, excepciones, módulos y buenas prácticas.
+
+---
+
+## 🛠️ Tecnologías
+
+**Lenguajes:** C · Python · TypeScript · SQL
+**Web y datos:** Next.js · FastAPI · PostgreSQL · pgvector
+**Herramientas:** Git y GitHub · Docker Compose · Make · Linux · Pygame
+**Conceptos:** algoritmia y grafos · concurrencia · estructuras de datos · LLM y RAG · OSINT
+
+---
+
+## 🎓 Formación
+
+- **42 Madrid** — programación (metodología *peer-to-peer*, por proyectos).
+- **Grado en Criminología, Universidad Pontificia Comillas** — TFG sobre fuentes abiertas (OSINT) aplicadas a la investigación criminológica, con entrega en marzo de 2027.
+
+---
+
+## 📫 Contacto
+
+- GitHub: [@albabmoran](https://github.com/albabmoran)
+- 42: `albben-a`
