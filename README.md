@@ -79,4 +79,5 @@ En 42 no hay clases magistrales: cada proyecto se aprende investigando, probando
 ## 📫 Contacto
 
 - GitHub: [@albabmoran](https://github.com/albabmoran)
+- LinkedIn: [Alba Ben-Amed Morán](https://www.linkedin.com/in/alba-ben-amed-mor%C3%A1n)
 - 42: `albben-a`
